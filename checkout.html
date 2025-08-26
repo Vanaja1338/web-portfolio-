@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Vastralaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <h1 class="logo">Vastralaya — All-in-One</h1>
+                <p class="tagline">Shopping for Everyone — Trendy • Affordable • Festive</p>
+            </div>
+            
+            <div class="search-section">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search for products (dresses, shoes, toys…)">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <nav class="nav-section">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="women.html">Women</a></li>
+                    <li><a href="men.html">Men</a></li>
+                    <li><a href="kids.html">Kids</a></li>
+                    <li><a href="toys.html">Toys</a></li>
+                    <li><a href="makeup.html">Makeup</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li class="icon-link">
+                        <a href="wishlist.html" class="wishlist-link">
+                            <i class="fas fa-heart"></i>
+                            <span>Wishlist</span>
+                        </a>
+                    </li>
+                    <li class="icon-link">
+                        <a href="cart.html" class="cart-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Cart</span>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Checkout Progress -->
+    <section class="checkout-progress">
+        <div class="progress-container">
+            <div class="progress-step active">
+                <div class="step-number">1</div>
+                <span>Cart</span>
+            </div>
+            <div class="progress-line active"></div>
+            <div class="progress-step active">
+                <div class="step-number">2</div>
+                <span>Checkout</span>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-step">
+                <div class="step-number">3</div>
+                <span>Payment</span>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-step">
+                <div class="step-number">4</div>
+                <span>Confirmation</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout Content -->
+    <section class="checkout-page">
+        <div class="checkout-container">
+            <div class="checkout-content">
+                <!-- Checkout Form -->
+                <div class="checkout-form-section">
+                    <form id="checkoutForm" class="checkout-form">
+                        <!-- Shipping Information -->
+                        <div class="form-section">
+                            <h2>
+                                <i class="fas fa-shipping-fast"></i>
+                                Shipping Information
+                            </h2>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="fullName">Full Name *</label>
+                                    <input type="text" id="fullName" name="fullName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="address">Address *</label>
+                                    <textarea id="address" name="address" rows="3" required placeholder="House/Flat No., Street, Area"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="city">City *</label>
+                                    <input type="text" id="city" name="city" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="state">State *</label>
+                                    <select id="state" name="state" required>
+                                        <option value="">Select State</option>
+                                        <option value="andhra-pradesh">Andhra Pradesh</option>
+                                        <option value="delhi">Delhi</option>
+                                        <option value="gujarat">Gujarat</option>
+                                        <option value="karnataka">Karnataka</option>
+                                        <option value="maharashtra">Maharashtra</option>
+                                        <option value="tamil-nadu">Tamil Nadu</option>
+                                        <option value="uttar-pradesh">Uttar Pradesh</option>
+                                        <option value="west-bengal">West Bengal</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="pincode">Pincode *</label>
+                                    <input type="text" id="pincode" name="pincode" required pattern="[0-9]{6}">
+                                </div>
+                            </div>
+                            
+                            <div class="address-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="saveAddress">
+                                    <span class="checkmark"></span>
+                                    Save this address for future orders
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Payment Method -->
+                        <div class="form-section">
+                            <h2>
+                                <i class="fas fa-credit-card"></i>
+                                Payment Method
+                            </h2>
+                            <div class="payment-methods">
+                                <div class="payment-option">
+                                    <label class="radio-label">
+                                        <input type="radio" name="paymentMethod" value="upi" checked>
+                                        <span class="radio-checkmark"></span>
+                                        <div class="payment-info">
+                                            <i class="fas fa-mobile-alt"></i>
+                                            <span>UPI Payment</span>
+                                        </div>
+                                    </label>
+                                </div>
+                                <div class="payment-option">
+                                    <label class="radio-label">
+                                        <input type="radio" name="paymentMethod" value="card">
+                                        <span class="radio-checkmark"></span>
+                                        <div class="payment-info">
+                                            <i class="fas fa-credit-card"></i>
+                                            <span>Credit/Debit Card</span>
+                                        </div>
+                                    </label>
+                                </div>
+                                <div class="payment-option">
+                                    <label class="radio-label">
+                                        <input type="radio" name="paymentMethod" value="cod">
+                                        <span class="radio-checkmark"></span>
+                                        <div class="payment-info">
+                                            <i class="fas fa-money-bill-wave"></i>
+                                            <span>Cash on Delivery</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- UPI Details -->
+                            <div id="upiDetails" class="payment-details">
+                                <div class="form-group">
+                                    <label for="upiId">UPI ID</label>
+                                    <input type="text" id="upiId" name="upiId" placeholder="yourname@paytm">
+                                </div>
+                            </div>
+
+                            <!-- Card Details -->
+                            <div id="cardDetails" class="payment-details" style="display: none;">
+                                <div class="form-grid">
+                                    <div class="form-group full-width">
+                                        <label for="cardNumber">Card Number</label>
+                                        <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="expiryDate">Expiry Date</label>
+                                        <input type="text" id="expiryDate" name="expiryDate" placeholder="MM/YY">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cvv">CVV</label>
+                                        <input type="text" id="cvv" name="cvv" placeholder="123">
+                                    </div>
+                                    <div class="form-group full-width">
+                                        <label for="cardName">Name on Card</label>
+                                        <input type="text" id="cardName" name="cardName">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- COD Details -->
+                            <div id="codDetails" class="payment-details" style="display: none;">
+                                <div class="cod-info">
+                                    <i class="fas fa-info-circle"></i>
+                                    <p>You can pay in cash when your order is delivered. Additional charges may apply.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Order Summary Sidebar -->
+                <div class="order-summary-sidebar">
+                    <div class="summary-card">
+                        <h2>Order Summary</h2>
+                        
+                        <!-- Order Items -->
+                        <div class="order-items">
+                            <div class="order-item">
+                                <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=60&h=60&fit=crop" alt="Designer Dress" />
+                                <div class="item-details">
+                                    <h4>Designer Festive Dress</h4>
+                                    <p>Size: M, Color: Red</p>
+                                    <span class="item-qty">Qty: 1</span>
+                                </div>
+                                <div class="item-price">₹1,299</div>
+                            </div>
+                            <div class="order-item">
+                                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=60&h=60&fit=crop" alt="Lipstick Set" />
+                                <div class="item-details">
+                                    <h4>Matte Lipstick Set</h4>
+                                    <p>Brand: Lakme</p>
+                                    <span class="item-qty">Qty: 2</span>
+                                </div>
+                                <div class="item-price">₹2,598</div>
+                            </div>
+                            <div class="order-item">
+                                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=60&h=60&fit=crop" alt="LEGO Set" />
+                                <div class="item-details">
+                                    <h4>LEGO Creator Set</h4>
+                                    <p>Age: 7+</p>
+                                    <span class="item-qty">Qty: 1</span>
+                                </div>
+                                <div class="item-price">₹1,499</div>
+                            </div>
+                        </div>
+
+                        <!-- Price Breakdown -->
+                        <div class="price-breakdown">
+                            <div class="price-row">
+                                <span>Subtotal (3 items)</span>
+                                <span>₹5,396</span>
+                            </div>
+                            <div class="price-row">
+                                <span>Shipping</span>
+                                <span>FREE</span>
+                            </div>
+                            <div class="price-row">
+                                <span>Tax (GST 18%)</span>
+                                <span>₹971</span>
+                            </div>
+                            <hr class="summary-divider">
+                            <div class="price-row total-row">
+                                <span>Total</span>
+                                <span>₹6,367</span>
+                            </div>
+                        </div>
+
+                        <!-- Delivery Info -->
+                        <div class="delivery-info">
+                            <div class="delivery-option">
+                                <i class="fas fa-truck"></i>
+                                <div>
+                                    <strong>Standard Delivery</strong>
+                                    <p>5-7 business days</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Place Order Button -->
+                        <button type="submit" form="checkoutForm" class="place-order-btn">
+                            <i class="fas fa-lock"></i>
+                            Place Order
+                        </button>
+
+                        <!-- Security Info -->
+                        <div class="security-info">
+                            <i class="fas fa-shield-alt"></i>
+                            <p>Your payment information is secure and encrypted</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Payment method switching
+        document.querySelectorAll('input[name="paymentMethod"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                // Hide all payment details
+                document.querySelectorAll('.payment-details').forEach(detail => {
+                    detail.style.display = 'none';
+                });
+                
+                // Show selected payment details
+                const selectedMethod = this.value;
+                const detailsElement = document.getElementById(selectedMethod + 'Details');
+                if (detailsElement) {
+                    detailsElement.style.display = 'block';
+                }
+            });
+        });
+
+        // Form validation and submission
+        document.getElementById('checkoutForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Basic validation
+            const requiredFields = this.querySelectorAll('[required]');
+            let isValid = true;
+            
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    field.style.borderColor = '#dc3545';
+                    isValid = false;
+                } else {
+                    field.style.borderColor = '';
+                }
+            });
+            
+            if (!isValid) {
+                alert('Please fill in all required fields');
+                return;
+            }
+            
+            // Validate payment method specific fields
+            const paymentMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+            
+            if (paymentMethod === 'upi') {
+                const upiId = document.getElementById('upiId').value;
+                if (!upiId) {
+                    alert('Please enter your UPI ID');
+                    return;
+                }
+            } else if (paymentMethod === 'card') {
+                const cardNumber = document.getElementById('cardNumber').value;
+                const expiryDate = document.getElementById('expiryDate').value;
+                const cvv = document.getElementById('cvv').value;
+                
+                if (!cardNumber || !expiryDate || !cvv) {
+                    alert('Please fill in all card details');
+                    return;
+                }
+            }
+            
+            // Show loading state
+            const submitBtn = document.querySelector('.place-order-btn');
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+            submitBtn.disabled = true;
+            
+            // Simulate order processing
+            setTimeout(() => {
+                // Generate order number
+                const orderNumber = 'VAS' + Date.now().toString().slice(-8);
+                
+                // Redirect to confirmation page with order details
+                window.location.href = `confirmation.html?order=${orderNumber}&total=6367&method=${paymentMethod}`;
+            }, 2000);
+        });
+
+        // Pincode validation
+        document.getElementById('pincode').addEventListener('input', function() {
+            this.value = this.value.replace(/\D/g, '').slice(0, 6);
+        });
+
+        // Phone number validation
+        document.getElementById('phone').addEventListener('input', function() {
+            this.value = this.value.replace(/\D/g, '').slice(0, 10);
+        });
+
+        // Card number formatting
+        document.getElementById('cardNumber').addEventListener('input', function() {
+            let value = this.value.replace(/\D/g, '');
+            value = value.replace(/(\d{4})(?=\d)/g, '$1 ');
+            this.value = value;
+        });
+
+        // Expiry date formatting
+        document.getElementById('expiryDate').addEventListener('input', function() {
+            let value = this.value.replace(/\D/g, '');
+            if (value.length >= 2) {
+                value = value.substring(0, 2) + '/' + value.substring(2, 4);
+            }
+            this.value = value;
+        });
+
+        // CVV validation
+        document.getElementById('cvv').addEventListener('input', function() {
+            this.value = this.value.replace(/\D/g, '').slice(0, 3);
+        });
+    </script>
+</body>
+</html>

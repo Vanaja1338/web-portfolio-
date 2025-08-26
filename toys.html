@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toys Collection - Vastralaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <h1 class="logo">Vastralaya — All-in-One</h1>
+                <p class="tagline">Shopping for Everyone — Trendy • Affordable • Festive</p>
+            </div>
+            
+            <div class="search-section">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search for products (dresses, shoes, toys…)">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <nav class="nav-section">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="women.html">Women</a></li>
+                    <li><a href="men.html">Men</a></li>
+                    <li><a href="kids.html">Kids</a></li>
+                    <li><a href="toys.html" class="active">Toys</a></li>
+                    <li><a href="makeup.html">Makeup</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                    <li class="icon-link">
+                        <a href="#wishlist" class="wishlist-link">
+                            <i class="fas fa-heart"></i>
+                            <span>Wishlist</span>
+                        </a>
+                    </li>
+                    <li class="icon-link">
+                        <a href="#cart" class="cart-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Cart</span>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Toys Banner -->
+    <section class="category-banner toys-banner">
+        <div class="banner-content">
+            <div class="banner-text">
+                <h1>Toys & Games</h1>
+                <p>Fun & Learning Combined — Educational Toys for Every Age</p>
+                <div class="banner-badges">
+                    <span class="badge">Safe & Non-Toxic</span>
+                    <span class="badge">Educational</span>
+                    <span class="badge">Age Appropriate</span>
+                </div>
+            </div>
+            <div class="banner-image">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop" alt="Toys Collection" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Age Filters -->
+    <section class="filters-section">
+        <div class="filters-container">
+            <h3>Shop by Age</h3>
+            <div class="age-filters">
+                <button class="age-filter active" data-age="all">All Ages</button>
+                <button class="age-filter" data-age="1-3">1–3 Years</button>
+                <button class="age-filter" data-age="4-6">4–6 Years</button>
+                <button class="age-filter" data-age="7+">7+ Years</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="category-products-section">
+        <div class="products-container">
+            <div class="products-grid-category">
+                <div class="product-card toys-card" data-age="4-6">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=400&fit=crop" alt="LEGO Building Set" />
+                        <div class="age-label">4-6 Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">LEGO Classic Building Set</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <div class="product-price">₹2,499</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="7+">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=300&h=400&fit=crop" alt="RC Car" />
+                        <div class="age-label">7+ Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Remote Control Racing Car</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.6)</span>
+                        </div>
+                        <div class="product-price">₹3,299</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="1-3">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=300&h=400&fit=crop" alt="Soft Doll" />
+                        <div class="age-label">1-3 Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Cuddly Soft Doll</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <div class="product-price">₹899</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="4-6">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=300&h=400&fit=crop" alt="Jigsaw Puzzle" />
+                        <div class="age-label">4-6 Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">100-Piece Animal Puzzle</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.5)</span>
+                        </div>
+                        <div class="product-price">₹699</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="7+">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=300&h=400&fit=crop" alt="LEGO Technic" />
+                        <div class="age-label">7+ Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">LEGO Technic Robot Kit</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <div class="product-price">₹4,999</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="1-3">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1571945153237-4929e783af4a?w=300&h=400&fit=crop" alt="Stacking Rings" />
+                        <div class="age-label">1-3 Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Colorful Stacking Rings</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.4)</span>
+                        </div>
+                        <div class="product-price">₹599</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="4-6">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?w=300&h=400&fit=crop" alt="Action Figure" />
+                        <div class="age-label">4-6 Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Superhero Action Figure</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.2)</span>
+                        </div>
+                        <div class="product-price">₹1,299</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="7+">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1506629905607-d405b68a0b5d?w=300&h=400&fit=crop" alt="Science Kit" />
+                        <div class="age-label">7+ Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Chemistry Science Kit</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <div class="product-price">₹2,799</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="1-3">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=400&fit=crop" alt="Musical Toy" />
+                        <div class="age-label">1-3 Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Musical Learning Toy</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <div class="product-price">₹1,199</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="4-6">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=300&h=400&fit=crop" alt="Board Game" />
+                        <div class="age-label">4-6 Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Family Board Game</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.6)</span>
+                        </div>
+                        <div class="product-price">₹1,599</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="7+">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=300&h=400&fit=crop" alt="Drone" />
+                        <div class="age-label">7+ Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mini Camera Drone</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.3)</span>
+                        </div>
+                        <div class="product-price">₹5,999</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card toys-card" data-age="1-3">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=300&h=400&fit=crop" alt="Push Toy" />
+                        <div class="age-label">1-3 Years</div>
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Walking Push Toy</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.5)</span>
+                        </div>
+                        <div class="product-price">₹1,799</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Age filter functionality
+        document.querySelectorAll('.age-filter').forEach(filter => {
+            filter.addEventListener('click', function() {
+                // Remove active class from all filters
+                document.querySelectorAll('.age-filter').forEach(f => f.classList.remove('active'));
+                this.classList.add('active');
+                
+                const selectedAge = this.dataset.age;
+                const products = document.querySelectorAll('.toys-card');
+                
+                products.forEach(product => {
+                    if (selectedAge === 'all' || product.dataset.age === selectedAge) {
+                        product.style.display = 'block';
+                    } else {
+                        product.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Add to cart functionality
+        document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const cartCount = document.querySelector('.cart-count');
+                let count = parseInt(cartCount.textContent);
+                cartCount.textContent = count + 1;
+                
+                this.textContent = 'Added!';
+                this.style.background = '#28a745';
+                setTimeout(() => {
+                    this.textContent = 'Add to Cart';
+                    this.style.background = '';
+                }, 1500);
+            });
+        });
+
+        // Wishlist functionality
+        document.querySelectorAll('.wishlist-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.classList.toggle('active');
+                const icon = this.querySelector('i');
+                if (this.classList.contains('active')) {
+                    icon.style.color = '#ff4757';
+                } else {
+                    icon.style.color = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

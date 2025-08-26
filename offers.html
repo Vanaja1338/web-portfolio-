@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festive Offers - Vastralaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <h1 class="logo">Vastralaya — All-in-One</h1>
+                <p class="tagline">Shopping for Everyone — Trendy • Affordable • Festive</p>
+            </div>
+            
+            <div class="search-section">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search for products (dresses, shoes, toys…)">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <nav class="nav-section">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="women.html">Women</a></li>
+                    <li><a href="men.html">Men</a></li>
+                    <li><a href="kids.html">Kids</a></li>
+                    <li><a href="toys.html">Toys</a></li>
+                    <li><a href="makeup.html">Makeup</a></li>
+                    <li><a href="offers.html" class="active">Offers</a></li>
+                    <li class="icon-link">
+                        <a href="#wishlist" class="wishlist-link">
+                            <i class="fas fa-heart"></i>
+                            <span>Wishlist</span>
+                        </a>
+                    </li>
+                    <li class="icon-link">
+                        <a href="#cart" class="cart-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Cart</span>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Festival Offers Banner -->
+    <section class="offers-banner">
+        <div class="offers-banner-content">
+            <div class="banner-text">
+                <h1>Festive Season Sale — Up to 60% Off</h1>
+                <p>Celebrate the festive season with amazing deals across all categories!</p>
+                
+                <!-- Countdown Timer -->
+                <div class="countdown-timer">
+                    <div class="timer-label">Sale Ends In:</div>
+                    <div class="timer-display">
+                        <div class="time-unit">
+                            <span id="days">05</span>
+                            <label>Days</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="hours">12</span>
+                            <label>Hours</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="minutes">30</span>
+                            <label>Minutes</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="seconds">45</span>
+                            <label>Seconds</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="banner-decoration">
+                <i class="fas fa-gift"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-sparkles"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Offer Tiles -->
+    <section class="offer-tiles-section">
+        <div class="offer-tiles-container">
+            <h2 class="section-title">Category Offers</h2>
+            <div class="offer-tiles-grid">
+                <div class="offer-tile women-offer">
+                    <div class="offer-badge limited-time">Limited Time</div>
+                    <div class="offer-content">
+                        <div class="offer-icon">
+                            <i class="fas fa-female"></i>
+                        </div>
+                        <h3>Women Festive Wear</h3>
+                        <p>Elegant sarees, lehengas & ethnic wear</p>
+                        <div class="offer-discount">Up to 50% OFF</div>
+                        <a href="women.html" class="offer-btn">Shop Now</a>
+                    </div>
+                </div>
+
+                <div class="offer-tile men-offer">
+                    <div class="offer-badge flash-deal">Flash Deal</div>
+                    <div class="offer-content">
+                        <div class="offer-icon">
+                            <i class="fas fa-male"></i>
+                        </div>
+                        <h3>Men Essentials</h3>
+                        <p>Shirts, trousers, accessories & more</p>
+                        <div class="offer-discount">Up to 40% OFF</div>
+                        <a href="men.html" class="offer-btn">Shop Now</a>
+                    </div>
+                </div>
+
+                <div class="offer-tile kids-offer">
+                    <div class="offer-badge limited-time">Limited Time</div>
+                    <div class="offer-content">
+                        <div class="offer-icon">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <h3>Kids Combo Packs</h3>
+                        <p>Clothing sets, toys & accessories</p>
+                        <div class="offer-discount">Buy 2 Get 1 FREE</div>
+                        <a href="kids.html" class="offer-btn">Shop Now</a>
+                    </div>
+                </div>
+
+                <div class="offer-tile toys-offer">
+                    <div class="offer-badge flash-deal">Flash Deal</div>
+                    <div class="offer-content">
+                        <div class="offer-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h3>Toys under ₹999</h3>
+                        <p>Educational toys, games & puzzles</p>
+                        <div class="offer-discount">Starting ₹299</div>
+                        <a href="toys.html" class="offer-btn">Shop Now</a>
+                    </div>
+                </div>
+
+                <div class="offer-tile makeup-offer">
+                    <div class="offer-badge limited-time">Limited Time</div>
+                    <div class="offer-content">
+                        <div class="offer-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Makeup Bundles</h3>
+                        <p>Complete makeup kits & beauty sets</p>
+                        <div class="offer-discount">Up to 60% OFF</div>
+                        <a href="makeup.html" class="offer-btn">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flash Deals Section -->
+    <section class="flash-deals-section">
+        <div class="flash-deals-container">
+            <h2 class="section-title">⚡ Flash Deals</h2>
+            <div class="flash-deals-grid">
+                <div class="flash-deal-card">
+                    <div class="deal-timer">
+                        <i class="fas fa-clock"></i>
+                        <span>2h 30m left</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=200&h=200&fit=crop" alt="Flash Deal" />
+                    <div class="deal-info">
+                        <h4>Designer Dress</h4>
+                        <div class="deal-price">
+                            <span class="current">₹1,299</span>
+                            <span class="original">₹2,599</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flash-deal-card">
+                    <div class="deal-timer">
+                        <i class="fas fa-clock"></i>
+                        <span>1h 45m left</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop" alt="Flash Deal" />
+                    <div class="deal-info">
+                        <h4>Premium Shirt</h4>
+                        <div class="deal-price">
+                            <span class="current">₹999</span>
+                            <span class="original">₹1,899</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flash-deal-card">
+                    <div class="deal-timer">
+                        <i class="fas fa-clock"></i>
+                        <span>3h 15m left</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=200&h=200&fit=crop" alt="Flash Deal" />
+                    <div class="deal-info">
+                        <h4>LEGO Set</h4>
+                        <div class="deal-price">
+                            <span class="current">₹1,499</span>
+                            <span class="original">₹2,499</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flash-deal-card">
+                    <div class="deal-timer">
+                        <i class="fas fa-clock"></i>
+                        <span>4h 20m left</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=200&h=200&fit=crop" alt="Flash Deal" />
+                    <div class="deal-info">
+                        <h4>Makeup Kit</h4>
+                        <div class="deal-price">
+                            <span class="current">₹1,999</span>
+                            <span class="original">₹3,499</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const saleEnd = now + (5 * 24 * 60 * 60 * 1000) + (12 * 60 * 60 * 1000) + (30 * 60 * 1000) + (45 * 1000);
+            const distance = saleEnd - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+
+        // Update countdown every second
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // Flash deal timers
+        function updateFlashDeals() {
+            const dealTimers = document.querySelectorAll('.deal-timer span');
+            dealTimers.forEach(timer => {
+                const timeText = timer.textContent;
+                const parts = timeText.split(' ');
+                const time = parts[0];
+                const [hours, minutes] = time.split('h ');
+                
+                let totalMinutes = parseInt(hours) * 60 + parseInt(minutes.replace('m', ''));
+                totalMinutes--;
+                
+                if (totalMinutes <= 0) {
+                    timer.textContent = 'Expired';
+                    timer.parentElement.style.background = '#999';
+                } else {
+                    const newHours = Math.floor(totalMinutes / 60);
+                    const newMinutes = totalMinutes % 60;
+                    timer.textContent = `${newHours}h ${newMinutes}m left`;
+                }
+            });
+        }
+
+        // Update flash deals every minute
+        setInterval(updateFlashDeals, 60000);
+    </script>
+</body>
+</html>

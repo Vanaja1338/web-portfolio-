@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist - Vastralaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <h1 class="logo">Vastralaya — All-in-One</h1>
+                <p class="tagline">Shopping for Everyone — Trendy • Affordable • Festive</p>
+            </div>
+            
+            <div class="search-section">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search for products (dresses, shoes, toys…)">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <nav class="nav-section">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="women.html">Women</a></li>
+                    <li><a href="men.html">Men</a></li>
+                    <li><a href="kids.html">Kids</a></li>
+                    <li><a href="toys.html">Toys</a></li>
+                    <li><a href="makeup.html">Makeup</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li class="icon-link">
+                        <a href="wishlist.html" class="wishlist-link active">
+                            <i class="fas fa-heart"></i>
+                            <span>Wishlist</span>
+                        </a>
+                    </li>
+                    <li class="icon-link">
+                        <a href="cart.html" class="cart-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Cart</span>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Wishlist Page Content -->
+    <section class="wishlist-page">
+        <div class="wishlist-container">
+            <div class="wishlist-header">
+                <h1>My Wishlist</h1>
+                <p class="wishlist-subtitle">Items you've saved for later</p>
+                <div class="wishlist-actions">
+                    <button class="share-wishlist-btn">
+                        <i class="fas fa-share-alt"></i>
+                        Share Wishlist
+                    </button>
+                    <span class="wishlist-count">5 items</span>
+                </div>
+            </div>
+
+            <!-- Wishlist Items Grid -->
+            <div class="wishlist-items-grid" id="wishlistGrid">
+                <div class="wishlist-item">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=300&h=400&fit=crop" alt="Designer Dress" />
+                        <div class="item-badge">50% OFF</div>
+                    </div>
+                    <div class="item-info">
+                        <h3 class="item-name">Designer Festive Dress</h3>
+                        <p class="item-category">Women's Clothing</p>
+                        <div class="item-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.5)</span>
+                        </div>
+                        <div class="item-price">
+                            <span class="current-price">₹1,299</span>
+                            <span class="original-price">₹2,599</span>
+                        </div>
+                        <div class="item-actions">
+                            <button class="move-to-cart-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                                Move to Cart
+                            </button>
+                            <button class="remove-from-wishlist-btn">
+                                <i class="fas fa-trash"></i>
+                                Remove
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="wishlist-item">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=300&h=400&fit=crop" alt="Lipstick Set" />
+                    </div>
+                    <div class="item-info">
+                        <h3 class="item-name">Matte Lipstick Set (5 Shades)</h3>
+                        <p class="item-category">Makeup & Beauty</p>
+                        <div class="item-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.5)</span>
+                        </div>
+                        <div class="item-price">
+                            <span class="current-price">₹1,299</span>
+                        </div>
+                        <div class="item-actions">
+                            <button class="move-to-cart-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                                Move to Cart
+                            </button>
+                            <button class="remove-from-wishlist-btn">
+                                <i class="fas fa-trash"></i>
+                                Remove
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="wishlist-item">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=400&fit=crop" alt="Premium Shirt" />
+                    </div>
+                    <div class="item-info">
+                        <h3 class="item-name">Premium Cotton Shirt</h3>
+                        <p class="item-category">Men's Clothing</p>
+                        <div class="item-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.2)</span>
+                        </div>
+                        <div class="item-price">
+                            <span class="current-price">₹999</span>
+                            <span class="original-price">₹1,899</span>
+                        </div>
+                        <div class="item-actions">
+                            <button class="move-to-cart-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                                Move to Cart
+                            </button>
+                            <button class="remove-from-wishlist-btn">
+                                <i class="fas fa-trash"></i>
+                                Remove
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="wishlist-item">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=400&fit=crop" alt="LEGO Set" />
+                        <div class="item-badge">Flash Deal</div>
+                    </div>
+                    <div class="item-info">
+                        <h3 class="item-name">LEGO Creator Building Set</h3>
+                        <p class="item-category">Toys & Games</p>
+                        <div class="item-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <div class="item-price">
+                            <span class="current-price">₹1,499</span>
+                            <span class="original-price">₹2,499</span>
+                        </div>
+                        <div class="item-actions">
+                            <button class="move-to-cart-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                                Move to Cart
+                            </button>
+                            <button class="remove-from-wishlist-btn">
+                                <i class="fas fa-trash"></i>
+                                Remove
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="wishlist-item">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=400&fit=crop" alt="Kids Dress" />
+                    </div>
+                    <div class="item-info">
+                        <h3 class="item-name">Colorful Kids Party Dress</h3>
+                        <p class="item-category">Kids Clothing</p>
+                        <div class="item-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.6)</span>
+                        </div>
+                        <div class="item-price">
+                            <span class="current-price">₹799</span>
+                        </div>
+                        <div class="item-actions">
+                            <button class="move-to-cart-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                                Move to Cart
+                            </button>
+                            <button class="remove-from-wishlist-btn">
+                                <i class="fas fa-trash"></i>
+                                Remove
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Empty State (Hidden by default) -->
+            <div class="empty-wishlist" id="emptyWishlist" style="display: none;">
+                <div class="empty-state-content">
+                    <i class="fas fa-heart-broken"></i>
+                    <h2>Your wishlist is empty</h2>
+                    <p>Looks like you haven't added any items to your wishlist yet. Start browsing and save items you love!</p>
+                    <a href="index.html" class="start-shopping-btn">
+                        <i class="fas fa-shopping-bag"></i>
+                        Start Shopping
+                    </a>
+                </div>
+            </div>
+
+            <!-- Recommended Items -->
+            <div class="recommended-section">
+                <h2>You might also like</h2>
+                <div class="recommended-grid">
+                    <div class="recommended-item">
+                        <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=200&h=250&fit=crop" alt="Recommended" />
+                        <h4>Ethnic Kurta Set</h4>
+                        <div class="rec-price">₹1,599</div>
+                        <button class="add-to-wishlist-rec">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="recommended-item">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=200&h=250&fit=crop" alt="Recommended" />
+                        <h4>Waterproof Eyeliner</h4>
+                        <div class="rec-price">₹599</div>
+                        <button class="add-to-wishlist-rec">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="recommended-item">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&h=250&fit=crop" alt="Recommended" />
+                        <h4>Casual T-Shirt</h4>
+                        <div class="rec-price">₹499</div>
+                        <button class="add-to-wishlist-rec">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="recommended-item">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=200&h=250&fit=crop" alt="Recommended" />
+                        <h4>Puzzle Game Set</h4>
+                        <div class="rec-price">₹899</div>
+                        <button class="add-to-wishlist-rec">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Move to cart functionality
+        document.querySelectorAll('.move-to-cart-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const cartCount = document.querySelector('.cart-count');
+                let count = parseInt(cartCount.textContent);
+                cartCount.textContent = count + 1;
+                
+                this.innerHTML = '<i class="fas fa-check"></i> Added to Cart';
+                this.style.background = '#28a745';
+                this.disabled = true;
+                
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-shopping-cart"></i> Move to Cart';
+                    this.style.background = '';
+                    this.disabled = false;
+                }, 2000);
+            });
+        });
+
+        // Remove from wishlist
+        document.querySelectorAll('.remove-from-wishlist-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (confirm('Remove this item from your wishlist?')) {
+                    const wishlistItem = this.closest('.wishlist-item');
+                    wishlistItem.style.transform = 'scale(0)';
+                    wishlistItem.style.opacity = '0';
+                    
+                    setTimeout(() => {
+                        wishlistItem.remove();
+                        updateWishlistCount();
+                        checkEmptyState();
+                    }, 300);
+                }
+            });
+        });
+
+        // Share wishlist
+        document.querySelector('.share-wishlist-btn').addEventListener('click', function() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'My Vastralaya Wishlist',
+                    text: 'Check out my wishlist on Vastralaya!',
+                    url: window.location.href
+                });
+            } else {
+                // Fallback for browsers that don't support Web Share API
+                const url = window.location.href;
+                navigator.clipboard.writeText(url).then(() => {
+                    alert('Wishlist link copied to clipboard!');
+                });
+            }
+        });
+
+        // Add to wishlist from recommendations
+        document.querySelectorAll('.add-to-wishlist-rec').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.style.color = '#ff4757';
+                this.innerHTML = '<i class="fas fa-heart"></i>';
+                
+                // Show notification
+                const notification = document.createElement('div');
+                notification.className = 'wishlist-notification';
+                notification.textContent = 'Added to wishlist!';
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.remove();
+                }, 2000);
+            });
+        });
+
+        // Update wishlist count
+        function updateWishlistCount() {
+            const items = document.querySelectorAll('.wishlist-item').length;
+            document.querySelector('.wishlist-count').textContent = `${items} items`;
+        }
+
+        // Check if wishlist is empty
+        function checkEmptyState() {
+            const items = document.querySelectorAll('.wishlist-item');
+            const emptyState = document.getElementById('emptyWishlist');
+            const wishlistGrid = document.getElementById('wishlistGrid');
+            const recommendedSection = document.querySelector('.recommended-section');
+            
+            if (items.length === 0) {
+                wishlistGrid.style.display = 'none';
+                recommendedSection.style.display = 'none';
+                emptyState.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

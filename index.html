@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vastralaya — All-in-One Shopping</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <div class="header-container">
+            <!-- Left: Logo and Tagline -->
+            <div class="logo-section">
+                <h1 class="logo">Vastralaya — All-in-One</h1>
+                <p class="tagline">Shopping for Everyone — Trendy • Affordable • Festive</p>
+            </div>
+            
+            <!-- Center: Search Bar -->
+            <div class="search-section">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search for products (dresses, shoes, toys…)">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Right: Navigation Links -->
+            <nav class="nav-section">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#women">Women</a></li>
+                    <li><a href="#men">Men</a></li>
+                    <li><a href="#kids">Kids</a></li>
+                    <li><a href="#toys">Toys</a></li>
+                    <li><a href="#makeup">Makeup</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                    <li class="icon-link">
+                        <a href="#wishlist" class="wishlist-link">
+                            <i class="fas fa-heart"></i>
+                            <span>Wishlist</span>
+                        </a>
+                    </li>
+                    <li class="icon-link">
+                        <a href="#cart" class="cart-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Cart</span>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <!-- Left Column: Content -->
+            <div class="hero-content">
+                <h1 class="hero-headline">Celebrate This Season — Festive Offers Up to 60% Off</h1>
+                <p class="hero-paragraph">Discover the perfect festive collection for the entire family. From traditional wear to modern styles, find everything you need to make this season special with unbeatable prices and premium quality.</p>
+                <div class="hero-ctas">
+                    <button class="cta-primary">Shop Women</button>
+                    <button class="cta-secondary">Shop Men</button>
+                </div>
+            </div>
+            
+            <!-- Right Column: Image Slider -->
+            <div class="hero-slider">
+                <div class="slider-container">
+                    <div class="slide active">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=500&h=600&fit=crop&crop=face" alt="Women's Fashion" />
+                        <div class="slide-overlay">
+                            <h3>Women's Collection</h3>
+                            <p>Elegant & Trendy</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop&crop=face" alt="Men's Fashion" />
+                        <div class="slide-overlay">
+                            <h3>Men's Collection</h3>
+                            <p>Classic & Modern</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=500&h=600&fit=crop&crop=face" alt="Kids Fashion" />
+                        <div class="slide-overlay">
+                            <h3>Kids Collection</h3>
+                            <p>Fun & Comfortable</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="banner-slide toys">
+                            <i class="fas fa-gamepad"></i>
+                            <h3>Toys & Games</h3>
+                            <p>Fun for All Ages</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="banner-slide makeup">
+                            <i class="fas fa-palette"></i>
+                            <h3>Beauty & Makeup</h3>
+                            <p>Glow This Season</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                    <span class="dot" onclick="currentSlide(4)"></span>
+                    <span class="dot" onclick="currentSlide(5)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Ticker Section -->
+    <section class="ticker-section">
+        <div class="ticker-container">
+            <div class="ticker-content">
+                <i class="fas fa-fire"></i>
+                <span class="ticker-text">Upcoming Diwali Festive Sale — Free Shipping on ₹999+</span>
+                <i class="fas fa-shipping-fast"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Tiles Section -->
+    <section class="category-section">
+        <div class="category-container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <a href="/women" class="category-tile women">
+                    <div class="tile-image">
+                        <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=500&fit=crop&crop=face" alt="Women's Fashion" />
+                    </div>
+                    <div class="tile-content">
+                        <h3>Women</h3>
+                        <p>Elegant & Stylish</p>
+                    </div>
+                </a>
+
+                <a href="/men" class="category-tile men">
+                    <div class="tile-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=500&fit=crop&crop=face" alt="Men's Fashion" />
+                    </div>
+                    <div class="tile-content">
+                        <h3>Men</h3>
+                        <p>Classic & Modern</p>
+                    </div>
+                </a>
+
+                <a href="/kids" class="category-tile kids">
+                    <div class="tile-image">
+                        <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=400&h=500&fit=crop&crop=face" alt="Kids Fashion" />
+                    </div>
+                    <div class="tile-content">
+                        <h3>Kids</h3>
+                        <p>Fun & Comfortable</p>
+                    </div>
+                </a>
+
+                <a href="/toys" class="category-tile toys">
+                    <div class="tile-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=500&fit=crop" alt="Toys & Games" />
+                    </div>
+                    <div class="tile-content">
+                        <h3>Toys</h3>
+                        <p>Play & Learn</p>
+                    </div>
+                </a>
+
+                <a href="/makeup" class="category-tile makeup">
+                    <div class="tile-image">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=500&fit=crop&crop=face" alt="Beauty & Makeup" />
+                    </div>
+                    <div class="tile-content">
+                        <h3>Makeup</h3>
+                        <p>Beauty & Glow</p>
+                    </div>
+                </a>
+
+                <a href="/footwear" class="category-tile footwear">
+                    <div class="tile-image">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=500&fit=crop" alt="Footwear" />
+                    </div>
+                    <div class="tile-content">
+                        <h3>Footwear</h3>
+                        <p>Step in Style</p>
+                    </div>
+                </a>
+
+                <a href="/accessories" class="category-tile accessories">
+                    <div class="tile-image">
+                        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400&h=500&fit=crop&crop=face" alt="Accessories" />
+                    </div>
+                    <div class="tile-content">
+                        <h3>Accessories</h3>
+                        <p>Complete the Look</p>
+                    </div>
+                </a>
+
+                <a href="/home-kitchen" class="category-tile home-kitchen">
+                    <div class="tile-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=500&fit=crop" alt="Home & Kitchen" />
+                    </div>
+                    <div class="tile-content">
+                        <h3>Home & Kitchen</h3>
+                        <p>Comfort & Style</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-section">
+        <div class="featured-container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=300&h=400&fit=crop" alt="Elegant Dress" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Elegant Festive Dress</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.5)</span>
+                        </div>
+                        <div class="product-price">₹2,499</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=400&fit=crop" alt="Men's Shirt" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Premium Cotton Shirt</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.0)</span>
+                        </div>
+                        <div class="product-price">₹1,899</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=300&h=400&fit=crop" alt="Kids Outfit" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Cute Kids Party Wear</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <div class="product-price">₹1,299</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=400&fit=crop" alt="Educational Toy" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Educational Building Blocks</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <div class="product-price">₹899</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=300&h=400&fit=crop" alt="Makeup Kit" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Professional Makeup Kit</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.2)</span>
+                        </div>
+                        <div class="product-price">₹3,499</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=300&h=400&fit=crop" alt="Sneakers" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Trendy Sports Sneakers</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.6)</span>
+                        </div>
+                        <div class="product-price">₹2,999</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=300&h=400&fit=crop" alt="Handbag" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Designer Handbag</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.1)</span>
+                        </div>
+                        <div class="product-price">₹1,799</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=300&h=400&fit=crop" alt="Kitchen Set" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Modern Kitchen Set</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <div class="product-price">₹4,999</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main content area -->
+    <main class="main-content">
+        <div class="content-placeholder">
+            <h2>More Content Coming Soon</h2>
+            <p>Explore our amazing collections above!</p>
+        </div>
+    </main>
+
+    <script>
+        let slideIndex = 1;
+        showSlide(slideIndex);
+
+        function currentSlide(n) {
+            showSlide(slideIndex = n);
+        }
+
+        function showSlide(n) {
+            let slides = document.getElementsByClassName("slide");
+            let dots = document.getElementsByClassName("dot");
+            if (n > slides.length) {slideIndex = 1}
+            if (n < 1) {slideIndex = slides.length}
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].classList.remove("active");
+            }
+            for (let i = 0; i < dots.length; i++) {
+                dots[i].classList.remove("active");
+            }
+            slides[slideIndex-1].classList.add("active");
+            dots[slideIndex-1].classList.add("active");
+        }
+
+        // Auto-slide functionality
+        setInterval(function() {
+            slideIndex++;
+            showSlide(slideIndex);
+        }, 4000);
+    </script>
+</body>
+</html>

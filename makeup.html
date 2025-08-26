@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makeup & Beauty - Vastralaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <h1 class="logo">Vastralaya — All-in-One</h1>
+                <p class="tagline">Shopping for Everyone — Trendy • Affordable • Festive</p>
+            </div>
+            
+            <div class="search-section">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search for products (dresses, shoes, toys…)">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <nav class="nav-section">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="women.html">Women</a></li>
+                    <li><a href="men.html">Men</a></li>
+                    <li><a href="kids.html">Kids</a></li>
+                    <li><a href="toys.html">Toys</a></li>
+                    <li><a href="makeup.html" class="active">Makeup</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li class="icon-link">
+                        <a href="#wishlist" class="wishlist-link">
+                            <i class="fas fa-heart"></i>
+                            <span>Wishlist</span>
+                        </a>
+                    </li>
+                    <li class="icon-link">
+                        <a href="#cart" class="cart-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Cart</span>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Makeup Banner -->
+    <section class="category-banner makeup-banner">
+        <div class="banner-content">
+            <div class="banner-text">
+                <h1>Makeup & Beauty</h1>
+                <p>Enhance Your Natural Beauty — Premium Quality Cosmetics</p>
+                <div class="banner-badges">
+                    <span class="badge">Cruelty Free</span>
+                    <span class="badge">Dermatologically Tested</span>
+                    <span class="badge">Long Lasting</span>
+                </div>
+            </div>
+            <div class="banner-image">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=300&fit=crop" alt="Makeup Collection" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+        <div class="filters-container">
+            <div class="filter-group">
+                <h3>Brand</h3>
+                <div class="filter-options">
+                    <label><input type="checkbox" value="lakme"> Lakme</label>
+                    <label><input type="checkbox" value="maybelline"> Maybelline</label>
+                    <label><input type="checkbox" value="loreal"> L'Oreal</label>
+                    <label><input type="checkbox" value="nykaa"> Nykaa</label>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Price Range</h3>
+                <div class="filter-options">
+                    <label><input type="checkbox" value="under-500"> Under ₹500</label>
+                    <label><input type="checkbox" value="500-1000"> ₹500 - ₹1000</label>
+                    <label><input type="checkbox" value="1000-2000"> ₹1000 - ₹2000</label>
+                    <label><input type="checkbox" value="above-2000"> Above ₹2000</label>
+                </div>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Skin Type</h3>
+                <div class="filter-options">
+                    <label><input type="checkbox" value="oily"> Oily</label>
+                    <label><input type="checkbox" value="dry"> Dry</label>
+                    <label><input type="checkbox" value="combination"> Combination</label>
+                    <label><input type="checkbox" value="sensitive"> Sensitive</label>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="category-products-section">
+        <div class="products-container">
+            <div class="products-grid-makeup">
+                <div class="product-card makeup-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=300&h=400&fit=crop" alt="Lipstick Set" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="brand-name">Lakme</div>
+                        <h3 class="product-name">Matte Lipstick Set (5 Shades)</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.5)</span>
+                        </div>
+                        <div class="product-price">₹1,299</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card makeup-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=400&fit=crop" alt="Eyeliner" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="brand-name">Maybelline</div>
+                        <h3 class="product-name">Waterproof Eyeliner Pen</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.2)</span>
+                        </div>
+                        <div class="product-price">₹599</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card makeup-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=300&h=400&fit=crop" alt="Compact Powder" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="brand-name">L'Oreal</div>
+                        <h3 class="product-name">True Match Compact Powder</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <div class="product-price">₹899</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card makeup-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=300&h=400&fit=crop" alt="Face Wash" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="brand-name">Nykaa</div>
+                        <h3 class="product-name">Gentle Foaming Face Wash</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.6)</span>
+                        </div>
+                        <div class="product-price">₹399</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card makeup-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1583241800698-9c2e0c3d9e6e?w=300&h=400&fit=crop" alt="Foundation" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="brand-name">Maybelline</div>
+                        <h3 class="product-name">Fit Me Foundation</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.3)</span>
+                        </div>
+                        <div class="product-price">₹799</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card makeup-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=300&h=400&fit=crop" alt="Mascara" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="brand-name">L'Oreal</div>
+                        <h3 class="product-name">Volume Million Lashes Mascara</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <div class="product-price">₹1,199</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card makeup-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=300&h=400&fit=crop" alt="Blush" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="brand-name">Lakme</div>
+                        <h3 class="product-name">Rose Powder Blush</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.1)</span>
+                        </div>
+                        <div class="product-price">₹649</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card makeup-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=300&h=400&fit=crop" alt="Eyeshadow Palette" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="brand-name">Nykaa</div>
+                        <h3 class="product-name">Nude Eyeshadow Palette</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <div class="product-price">₹1,599</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card makeup-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1631214540242-6b5b3d3b1b3b?w=300&h=400&fit=crop" alt="Concealer" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="brand-name">Maybelline</div>
+                        <h3 class="product-name">Instant Age Rewind Concealer</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.4)</span>
+                        </div>
+                        <div class="product-price">₹699</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card makeup-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1567721913486-6585f069b332?w=300&h=400&fit=crop" alt="Makeup Brushes" />
+                        <button class="wishlist-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="brand-name">Nykaa</div>
+                        <h3 class="product-name">Professional Makeup Brush Set</h3>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">(4.5)</span>
+                        </div>
+                        <div class="product-price">₹2,299</div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Add to cart functionality
+        document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const cartCount = document.querySelector('.cart-count');
+                let count = parseInt(cartCount.textContent);
+                cartCount.textContent = count + 1;
+                
+                this.textContent = 'Added!';
+                this.style.background = '#28a745';
+                setTimeout(() => {
+                    this.textContent = 'Add to Cart';
+                    this.style.background = '';
+                }, 1500);
+            });
+        });
+
+        // Wishlist functionality
+        document.querySelectorAll('.wishlist-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.classList.toggle('active');
+                const icon = this.querySelector('i');
+                if (this.classList.contains('active')) {
+                    icon.style.color = '#ff4757';
+                } else {
+                    icon.style.color = '';
+                }
+            });
+        });
+
+        // Filter functionality
+        document.querySelectorAll('.filter-options input[type="checkbox"]').forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                // Filter logic can be implemented here
+                console.log('Filter applied:', this.value, this.checked);
+            });
+        });
+    </script>
+</body>
+</html>
